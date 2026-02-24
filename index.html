@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <title>Asynchronous JavaScript and Fetch</title>
+        <script src="teambuilder.js"></script>
+        <link rel="stylesheet" href="teambuilder.css">
+        <link rel="stylesheet" href="https://fonts.cdnfonts.com/css/sf-pixelate-2">
+    </head>
+    <body>
+        <div id="header">
+            <h1>Pokemon Team Builder</h1>
+        </div>
+
+        <div id="teambuilder">
+
+
+            <div id="search">
+                <h3>Search Pokemon Name/ID</h3>
+                <input type="text" name="Name/ID" id="Name/ID">
+                <button onclick="search()" name="submit" id="submit">Submit</button>
+            </div>
+
+            <div id="image">
+                <img src="missingno.png" alt="Picture of Missingno" id="sprite">
+            </div>
+
+            <div id="sound">
+                <audio controls id="cry">
+                </audio>
+            </div>
+            <div id="moves">
+                 <h3>Moves</h3>
+                <div id="dropdown">
+                   
+    
+                        <select class="move" name="moves" id="move1">
+                        </select>
+
+                        <select class="move" name="moves" id="move2">
+                        </select>
+
+                        <select class="move" name="moves" id="move3">
+                        </select>
+
+                        <select class="move" name="moves" id="move4">
+                        </select>
+
+                        <button onclick="addPoke()" name="Add" id="add">Add To Team</button>
+           
+                </div>
+                
+            </div>
+
+            <div id="MyTeam">
+                <h1>Party</h1>
+                <div id="partyContainer">
+                </div>
+                
+            </div>
+
+            
+
+            
+
+         </div>
+
+    </body>
+
+
+
+</html>
